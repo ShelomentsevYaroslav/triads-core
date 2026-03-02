@@ -3,19 +3,21 @@ __pycache__/
 *.pyc
 *.pyo
 *.pyd
+*.log
 
-# Virtual environment
+# Virtual env
 .venv/
+env/
 venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
 
 # IDE
 .idea/
 .vscode/
-
-# Large data files
-*.csv
-*.xlsx
-*.xlsm
 
 # OS
 .DS_Store
