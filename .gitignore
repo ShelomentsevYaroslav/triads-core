@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Large data files
+*.csv
+*.xlsx
+*.xlsm
+
+# OS
+.DS_Store
+Thumbs.db
