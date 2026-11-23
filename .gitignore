@@ -1,24 +1,49 @@
-# Python
+# Byte-compiled / optimized / DLL files
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
+*$py.class
 *.pyd
 *.log
 
-# Virtual env
+# Virtual Environments
 .venv/
 env/
 venv/
+ENV/
+env.bak/
+venv.bak/
 
-# PyInstaller
+# PyInstaller & Build artifacts
 build/
 dist/
-*.spec
+*.manifest
 
-# IDE
+# IDE & Editor configurations
 .idea/
 .vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
 
-# OS
+# OS generated files
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Heavy datasets and generated output reports
+FILE_*.xlsx
+FILE_*.csv
+result*.csv
+added_triads.csv
+removed_triads.csv
+triads_output*.csv
+core/*.xlsx
+core/*.csv
+compare_report/
+project_tree.txt
+*.bat
+
+# Keep sample files in examples/
+!examples/*.csv
+!examples/*.xlsx

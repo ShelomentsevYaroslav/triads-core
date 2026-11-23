@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "triads-core"
+version = "2.2.0"
+authors = [
+  { name = "Yaroslav Shelomentsev" }
+]
+description = "Высокопроизводительный расчёт и фильтрация триад геодезических профилей"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "numba>=0.58.0",
+    "pandas>=2.0.0",
+    "openpyxl>=3.1.0",
+    "PySide6>=6.5.0",
+]
+
+[project.scripts]
+triads-core = "main:main"
+triads-gui = "gui:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

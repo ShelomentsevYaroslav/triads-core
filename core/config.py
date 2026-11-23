@@ -3,27 +3,38 @@ from dataclasses import dataclass
 
 @dataclass
 class TriadParams:
-    """
-    Параметры формирования вычислительных триад.
-    """
+    # Геометрические ограничения триады
+    L_value: float = 900.0
+    L_op: int = 1          # 0:< 1:<= 2:> 3:>=
 
-    # --- Геометрические ограничения ---
-    Lmax: float = 1000.0        # Максимальная длина триады в МЕТРАХ
-    kink_max: float = 0.1       # Максимально допустимый излом S/L
-    asym_max: float = 0.5       # min(L1, L2) / max(L1, L2) < asym_max
+    kink_value: float = 0.1
+    kink_op: int = 1       # обычно <=
+
+    ratio_min: float = 0.8
+    ratio_max: float = 1.25
+
+    # Превышение центральной точки
+    dh_factor: float = 400.0
+    dh_op: int = 2         # обычно >
+
     require_center_between: bool = True
 
-    # --- Единицы координат ---
-    # Если координаты в километрах -> 1000
-    # Если координаты в метрах -> 1
-    coordinate_unit_scale: float = 1000.0
+    # Поиск соседей
+    knn_neighbors: int = 16
+    max_local_candidates: int = 16
 
-    # --- Экспорт ---
-    excel_safe_limit: int = 900_000
+    # Единицы координат: auto | m | km
+    coordinate_units: str = "auto"
 
-    def get_search_radius(self) -> float:
-        """
-        Возвращает радиус поиска для KDTree
-        с учетом единиц координат.
-        """
-        return self.Lmax / self.coordinate_unit_scale
+    # Статистическая очистка
+    drop_rejected: bool = False
+    sigma_max_iter: int = 10
+
+    # Безопасность
+    max_triads: int = 2_000_000
+
+    def normalized_unit_mode(self) -> str:
+        mode = str(self.coordinate_units).strip().lower()
+        if mode not in {"auto", "m", "km"}:
+            return "auto"
+        return mode

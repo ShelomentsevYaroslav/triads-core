@@ -4,19 +4,19 @@ REQUIRED_COLUMNS = [
     "Y",
     "H",
     "G_n",
-    "G_buge"
+]
+
+
+OPTIONAL_COLUMNS = [
+    "G_buge",
+    "PR",
 ]
 
 
 def validate_columns(df):
-    """
-    Проверяет наличие обязательных столбцов.
-    Если хотя бы одного нет — выбрасывает исключение.
-    """
     missing = [col for col in REQUIRED_COLUMNS if col not in df.columns]
-
     if missing:
         raise ValueError(
             f"Отсутствуют обязательные столбцы: {missing}. "
-            f"Программа не может быть запущена."
+            f"Нужны минимум: {REQUIRED_COLUMNS}"
         )
