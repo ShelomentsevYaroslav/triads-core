@@ -13,7 +13,6 @@
   <a href="https://numba.pydata.org/"><img src="https://img.shields.io/badge/JIT%20Core-Numba%20LLVM-00A3E0?style=for-the-badge&logo=numba&logoColor=white" alt="Numba"></a>
   <a href="https://doc.qt.io/qtforpython-6/"><img src="https://img.shields.io/badge/GUI-PySide6%20%2F%20Qt6-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PySide6"></a>
   <a href="https://scipy.org/"><img src="https://img.shields.io/badge/Spatial-SciPy%20cKDTree-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-F7DF1E?style=for-the-badge&logoColor=black" alt="License: MIT"></a>
 </p>
 
 <p align="center">
@@ -283,7 +282,7 @@ python -m unittest discover -s tests -p "test_*.py"
 
 ## 📄 License & Author
 
-Distributed under the **MIT License**. See [LICENSE](LICENSE) for details.
+All Rights Reserved. Usage, copying, and distribution of the code are permitted only with the author's permission.
 
 - **Author**: Yaroslav Shelomentsev ([@ShelomentsevYaroslav](https://github.com/ShelomentsevYaroslav))
 - **Repository**: [https://github.com/ShelomentsevYaroslav/triads-core](https://github.com/ShelomentsevYaroslav/triads-core)
